@@ -64,6 +64,18 @@
   }
 }
 
+@media (width >= 48em) {
+  #contact {
+    & .contact-icons {
+      & div {
+        &:hover {
+          transform: scale(1.04);
+        }
+      }
+    }
+  }
+}
+
 @media (width >= 80em) {
   #contact {
     & .contact-icons {

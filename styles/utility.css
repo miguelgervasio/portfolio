@@ -1,17 +1,5 @@
-.py-base {
-  padding-block: var(--py-base);
-}
-
-.py-lg {
-  padding-block: var(--py-lg);
-}
-
 .py-xl {
   padding-block: var(--py-xl);
-}
-
-.px-lg {
-  padding-inline: var(--px-lg);
 }
 
 .container {
@@ -20,67 +8,28 @@
   margin-inline: auto;
 }
 
-.flex {
-  display: flex;
-}
-
-.items-center {
-  align-items: center;
-}
-
-.gap-1 {
-  gap: 1rem;
-}
-
-.gap-1\.5 {
-  gap: 1.5rem;
-}
-
-.desktop-only,
-.img-desktop-only {
+.desktop-only {
   display: none;
-}
-
-.mobile-only {
-  display: initial;
 }
 
 @media (width >= 48em) {
   .container {
-    --max-width: 40rem;
+    --max-width: 44rem;
   }
 
   .desktop-only {
     display: initial;
-  }
-
-  .mobile-only,
-  .img-desktop-only {
-    display: none;
   }
 }
 
 @media (width >= 64em) {
   .container {
-    --max-width: 55rem;
+    --max-width: 60rem;
   }
 }
 
 @media (width >= 80em) {
   .container {
-    --max-width: 80rem;
-    padding-inline: 2rem;
-  }
-
-  .desktop-only {
-    display: initial;
-  }
-
-  .img-desktop-only {
-    display: initial;
-  }
-
-  .mobile-only {
-    display: none;
+    --max-width: 72rem;
   }
 }

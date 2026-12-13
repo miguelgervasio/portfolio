@@ -14,32 +14,42 @@
 }
 
 :root {
-  --bg-color: #0f172a;
-  --stroke-color: #1e293b;
-  --bg-button: #1d4ed8;
+  --bg-color: #0b1120;
+  --surface: #111a2e;
+  --surface-2: #16213a;
+  --stroke-color: rgb(148 163 184 / 0.12);
+  --stroke-strong: rgb(148 163 184 / 0.24);
+  --bg-button: #2563eb;
+  --bg-button-hover: #3b82f6;
 
   --brand-color: #60a5fa;
+  --brand-color-2: #818cf8;
   --brand-color-dark: #1c2642;
+  --brand-gradient: linear-gradient(135deg, #60a5fa 0%, #818cf8 55%, #22d3ee 100%);
 
   --text-color-primary: #f1f5ff;
-  --text-color-secondary: #cbd5e1;
+  --text-color-secondary: #a5b4cb;
 
   --ff-sans: "Inter", system-ui, sans-serif;
   --fw-base: 400;
   --fw-md: 500;
+  --fw-semibold: 600;
   --fw-bold: 800;
 
   --fs-sm: 0.875rem;
   --fs-base: 1rem;
   --fs-lg: 1.25rem;
-  --fs-xl: 1.5rem;
+  --fs-xl: 2rem;
   --fs-2xl: 2.5rem;
 
-  --py-base: 1rem;
-  --py-lg: 1.5rem;
-  --py-xl: 3rem;
+  --py-xl: 4rem;
 
   --px-lg: 1.5rem;
+
+  --radius: 1rem;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-reveal: cubic-bezier(0.33, 1, 0.68, 1);
+  --header-h: 4.5rem;
 }
 
 html {
@@ -49,9 +59,8 @@ html {
   line-height: 1.6;
   color: var(--text-color-primary);
 
-  overflow-x: hidden;
-
   scroll-behavior: smooth;
+  scroll-padding-top: var(--header-h);
 }
 
 body {
@@ -59,13 +68,17 @@ body {
   overflow-x: hidden;
 }
 
+::selection {
+  background: rgb(96 165 250 / 0.35);
+}
+
 h1,
 h2,
 h3 {
-  line-height: 1.2;
+  line-height: 1.15;
   color: var(--text-color-primary);
   font-weight: var(--fw-bold);
-  letter-spacing: -0.04em;
+  letter-spacing: -0.035em;
 }
 
 h1 {
@@ -85,27 +98,78 @@ a {
   color: inherit;
   cursor: pointer;
 
-  transition: 200ms;
+  transition: color 200ms;
 }
 
-a:hover {
-  color: var(--brand-color);
+a:focus-visible,
+.button:focus-visible {
+  outline: 2px solid var(--brand-color);
+  outline-offset: 3px;
+  border-radius: 0.5rem;
 }
 
 img {
   max-width: 100%;
-  display: inline-block;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}
+
+.gradient-text {
+  background: var(--brand-gradient);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradient-shift 6s ease-in-out infinite;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  font-size: 0.75rem;
+  font-weight: var(--fw-semibold);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--brand-color);
+}
+
+.section-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+
+  text-align: center;
+  margin-bottom: 2.5rem;
+
+  & p {
+    color: var(--text-color-secondary);
+  }
+}
+
+.scroll-progress {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 100;
+
+  height: 2px;
+  background: var(--brand-gradient);
+  transform-origin: 0 50%;
+  transform: scaleX(var(--progress, 0));
 }
 
 @media (width >= 80em) {
   :root {
-    --fs-lg: 2rem;
+    --fs-lg: 1.25rem;
     --fs-xl: 3rem;
-    --fs-2xl: 4rem;
+    --fs-2xl: 4.25rem;
 
-    --py-base: 1.5rem;
-    --py-lg: 2.5rem;
-    --py-xl: 5rem;
+    --py-xl: 6rem;
 
     --px-lg: 2rem;
   }

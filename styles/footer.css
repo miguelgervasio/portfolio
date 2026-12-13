@@ -1,24 +1,13 @@
 footer {
-  background-color: rgba(0, 0, 0, 0.2);
+  border-top: 1px solid var(--stroke-color);
 
-  & div {
+  & .container {
     padding-block: 2rem;
-
-    & span {
-      display: flex;
-      justify-content: center;
-
-      font-size: var(--fs-sm);
-      color: var(--text-color-secondary);
-    }
+    text-align: center;
   }
-}
 
-@media (width >= 80em) {
-  footer {
-    & span {
-      display: flex;
-      justify-content: center;
-    }
+  & span {
+    font-size: var(--fs-sm);
+    color: var(--text-color-secondary);
   }
 }

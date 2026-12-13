@@ -3,340 +3,398 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <meta
+      name="description"
+      content="Miguel Gervasio — desenvolvedor focado em integrações, APIs e aplicações web modernas."
+    />
+    <meta name="theme-color" content="#0b1120" />
 
     <title>Miguel Gervasio - Desenvolvedor</title>
 
-    <link rel="stylesheet" href="./styles/index.css" />
-    <link rel="shortcut icon" href="./assets/favicon.png" type="image/x-icon" />
-
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap"
       rel="stylesheet"
     />
+
+    <link rel="shortcut icon" href="./assets/favicon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="./styles/index.css" />
+
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="./script.js" defer></script>
   </head>
   <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
     <header class="navigation">
-      <div class="container py-base">
-        <nav class="flex items-center gap-1.5">
-          <a href="#">
-            <img
-              class="desktop-only"
-              src="./assets/images/logo.jpeg"
-              alt="Logo Miguel Gervasio"
-            />
-            <p class="mobile-only">MG</p>
-            <p class="desktop-only">Miguel Gervasio</p>
+      <div class="container">
+        <nav>
+          <a href="#home" class="brand" aria-label="Início">
+            <span class="monogram" aria-hidden="true">MG</span>
+            <span class="brand-name">Miguel Gervasio</span>
           </a>
 
-          <a href="#home" class="desktop-only">Início</a>
-          <a href="#projects" class="desktop-only">Projetos</a>
-          <a href="#services" class="desktop-only">Serviços</a>
+          <div class="nav-links">
+            <a href="#home" class="desktop-only">Início</a>
+            <a href="#projects" class="desktop-only">Projetos</a>
+            <a href="#services" class="desktop-only">Serviços</a>
+          </div>
+
           <a href="#contact" class="button">Contato</a>
         </nav>
       </div>
     </header>
 
-    <section id="home">
-      <div class="container py-lg">
-        <div class="text-content">
-          <h1>Olá, meu nome é Miguel</h1>
-          <p>
-            Eu sou um desenvolvedor full-stack e estudante de Engenharia de
-            Software. Estou sempre buscando aprender novas tecnologias,
-            aprimorar minhas habilidades e transformar ideias em projetos
-            funcionais, eficientes e escaláveis.
-          </p>
+    <main>
+      <section id="home">
+        <div class="glow" aria-hidden="true"></div>
 
-          <div class="flex items-center gap-1">
-            <a
-              href="https://www.linkedin.com/in/miguel-gervasio/"
-              target="_blank"
-            >
-              <img
-                src="./assets/icons/linkedin.svg"
-                class="social"
-                alt="Ícone do linkedin"
-              />
-            </a>
+        <div class="container hero">
+          <div class="text-content">
+            <span class="eyebrow intro" style="--d: 0">
+              <span class="dot"></span> Desenvolvedor · Integrações &amp; APIs
+            </span>
 
-            <a href="https://github.com/miguelgervasio" target="_blank">
-              <img
-                src="./assets/icons/github.svg"
-                class="social"
-                alt="Ícone do github"
-              />
-            </a>
+            <h1 class="intro" style="--d: 1">
+              Olá, meu nome é <span class="gradient-text">Miguel</span>
+            </h1>
 
-            <a
-              href="mailto:miiguelgervasio@gmail.com?subject=Contato%20via%20portfólio"
-              target="_blank"
-            >
+            <p class="intro" style="--d: 2">
+              Conecto sistemas de gestão a aplicações web modernas — APIs,
+              integrações e automações que tiram trabalho manual da operação.
+              Hoje atuo com TOTVS RM em projetos nacionais e estudo Engenharia
+              de Software.
+            </p>
+
+            <div class="hero-actions intro" style="--d: 3">
+              <a href="#projects" class="button">Ver projetos</a>
+
+              <div class="socials">
+                <a
+                  href="https://www.linkedin.com/in/miguel-gervasio/"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="LinkedIn"
+                >
+                  <img src="./assets/icons/linkedin.svg" alt="" />
+                </a>
+                <a
+                  href="https://github.com/miguelgervasio"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="GitHub"
+                >
+                  <img src="./assets/icons/github.svg" alt="" />
+                </a>
+                <a
+                  href="mailto:miiguelgervasio@gmail.com?subject=Contato%20via%20portfólio"
+                  aria-label="E-mail"
+                >
+                  <img src="./assets/icons/email.svg" alt="" />
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="avatar intro" style="--d: 2">
+            <div class="avatar-ring">
               <img
-                src="./assets/icons/email.svg"
-                class="social"
-                alt="Ícone do email"
+                src="./assets/images/avatar.jpg"
+                alt="Foto de Miguel Gervasio"
+                width="800"
+                height="800"
               />
-            </a>
+            </div>
           </div>
         </div>
 
-        <div>
-          <img
-            src="./assets/images/logo.jpeg"
-            class="img-desktop-only"
-            alt="Ícone de computador"
-          />
+        <div class="container">
+          <div class="stack" aria-label="Tecnologias">
+            <div class="stack-group reveal">
+              <h3>Front-end</h3>
+              <ul>
+                <li><img src="./assets/icons/tech/typescript.svg" alt="" />TypeScript</li>
+                <li><img src="./assets/icons/tech/react.svg" alt="" />React</li>
+                <li><img src="./assets/icons/tech/nextdotjs.svg" alt="" />Next.js</li>
+                <li><img src="./assets/icons/tech/tailwindcss.svg" alt="" />Tailwind CSS</li>
+              </ul>
+            </div>
+            <div class="stack-group reveal">
+              <h3>Back-end</h3>
+              <ul>
+                <li><img src="./assets/icons/tech/nodedotjs.svg" alt="" />Node.js</li>
+                <li><img src="./assets/icons/tech/nestjs.svg" alt="" />NestJS</li>
+                <li><img src="./assets/icons/tech/postgresql.svg" alt="" />PostgreSQL</li>
+                <li><img src="./assets/icons/tech/microsoftsqlserver.svg" alt="" />SQL Server</li>
+              </ul>
+            </div>
+            <div class="stack-group reveal">
+              <h3>Infra</h3>
+              <ul>
+                <li><img src="./assets/icons/tech/docker.svg" alt="" />Docker</li>
+                <li><img src="./assets/icons/tech/git.svg" alt="" />Git</li>
+                <li><img src="./assets/icons/tech/github.svg" alt="" />GitHub</li>
+              </ul>
+            </div>
+            <div class="stack-group reveal">
+              <h3>IA &amp; Automação</h3>
+              <ul>
+                <li><img src="./assets/icons/tech/claude.svg" alt="" />Claude Code</li>
+                <li><img src="./assets/icons/tech/modelcontextprotocol.svg" alt="" />MCP</li>
+              </ul>
+            </div>
+          </div>
         </div>
-      </div>
+      </section>
 
-      <div class="icons">
-        <div class="container py-lg flex items-center gap-1">
-          <img src="./assets/images/tag-1.png" alt="Logo do github" />
+      <section id="projects">
+        <div class="container py-xl">
+          <header class="section-header reveal">
+            <span class="eyebrow">Portfólio</span>
+            <h2>Projetos</h2>
+            <p>Uma seleção de projetos que desenvolvi</p>
+          </header>
 
-          <img src="./assets/images/tag-2.png" alt="Logo do html" />
-
-          <img src="./assets/images/tag-3.png" alt="Logo do css" />
-
-          <img src="./assets/images/tag-4.png" alt="Logo do javascript" />
-
-          <img src="./assets/images/tag-5.png" alt="Logo do react" />
-
-          <img src="./assets/images/tag-6.png" alt="Logo do node.js" />
-        </div>
-      </div>
-
-      <div class="separator"></div>
-    </section>
-
-    <section id="projects">
-      <div class="container py-xl">
-        <header>
-          <h2>Projetos</h2>
-          <span>Veja meus projetos em destaque</span>
-        </header>
-
-        <div class="gallery">
-          <div class="content container">
-            <div class="card">
-              <figure>
-                <a
-                  href="https://miguelgervasio.github.io/projeto-convert/"
-                  target="_blank"
-                >
+          <div class="cards">
+            <article class="card reveal">
+              <a
+                href="https://miguelgervasio.github.io/projeto-convert/"
+                target="_blank"
+                rel="noopener"
+              >
+                <div class="card-media">
                   <img
                     src="./assets/images/projects/project-06.png"
-                    alt="Imagem do projeto"
+                    alt="Tela do projeto Convert"
                   />
-                </a>
-                <figcaption>
-                  <span>Convert</span>
-                </figcaption>
-              </figure>
-            </div>
+                </div>
+                <div class="card-body">
+                  <span class="tag">Aplicação web</span>
+                  <h3>Convert</h3>
+                  <p>Conversor de moedas estrangeiras para reais.</p>
+                  <span class="card-link">Ver projeto <i>→</i></span>
+                </div>
+              </a>
+            </article>
 
-            <div class="card">
-              <figure>
-                <a
-                  href="https://miguelgervasio.github.io/projeto-reembolso/"
-                  target="_blank"
-                >
+            <article class="card reveal">
+              <a
+                href="https://miguelgervasio.github.io/projeto-reembolso/"
+                target="_blank"
+                rel="noopener"
+              >
+                <div class="card-media">
                   <img
                     src="./assets/images/projects/project-07.png"
-                    alt="Imagem do projeto"
+                    alt="Tela do projeto Refund"
                   />
-                </a>
-                <figcaption>
-                  <span>Refund</span>
-                </figcaption>
-              </figure>
-            </div>
+                </div>
+                <div class="card-body">
+                  <span class="tag">Aplicação web</span>
+                  <h3>Refund</h3>
+                  <p>Solicitação e controle de despesas para reembolso.</p>
+                  <span class="card-link">Ver projeto <i>→</i></span>
+                </div>
+              </a>
+            </article>
 
-            <div class="card">
-              <figure>
-                <a
-                  href="https://miguelgervasio.github.io/projeto-patins-animation/"
-                  target="_blank"
-                >
+            <article class="card reveal">
+              <a
+                href="https://miguelgervasio.github.io/projeto-patins-animation/"
+                target="_blank"
+                rel="noopener"
+              >
+                <div class="card-media">
                   <img
                     src="./assets/images/projects/project-05.png"
-                    alt="Imagem do projeto"
+                    alt="Tela do projeto Snitap"
                   />
-                </a>
-                <figcaption>
-                  <span>Snitap</span>
-                </figcaption>
-              </figure>
-            </div>
+                </div>
+                <div class="card-body">
+                  <span class="tag">Landing page</span>
+                  <h3>Snitap</h3>
+                  <p>Página de produto com animações e visual marcante.</p>
+                  <span class="card-link">Ver projeto <i>→</i></span>
+                </div>
+              </a>
+            </article>
 
-            <div class="card">
-              <figure>
-                <a
-                  href="https://miguelgervasio.github.io/projeto-zingen/"
-                  target="_blank"
-                >
+            <article class="card reveal">
+              <a
+                href="https://miguelgervasio.github.io/projeto-zingen/"
+                target="_blank"
+                rel="noopener"
+              >
+                <div class="card-media">
                   <img
                     src="./assets/images/projects/project-04.png"
-                    alt="Imagem do projeto"
+                    alt="Tela do projeto Zingen"
                   />
-                </a>
-                <figcaption>
-                  <span>Zingen</span>
-                </figcaption>
-              </figure>
-            </div>
+                </div>
+                <div class="card-body">
+                  <span class="tag">Landing page</span>
+                  <h3>Zingen</h3>
+                  <p>Site de apresentação de um app de karaokê, responsivo.</p>
+                  <span class="card-link">Ver projeto <i>→</i></span>
+                </div>
+              </a>
+            </article>
 
-            <div class="card">
-              <figure>
-                <a
-                  href="https://miguelgervasio.github.io/projeto-travelgram/"
-                  target="_blank"
-                >
+            <article class="card reveal">
+              <a
+                href="https://miguelgervasio.github.io/projeto-travelgram/"
+                target="_blank"
+                rel="noopener"
+              >
+                <div class="card-media">
                   <img
                     src="./assets/images/projects/project-01.png"
-                    alt="Imagem do projeto"
+                    alt="Tela do projeto Travelgram"
                   />
-                </a>
-                <figcaption>
-                  <span>Travelgram</span>
-                </figcaption>
-              </figure>
-            </div>
+                </div>
+                <div class="card-body">
+                  <span class="tag">Layout responsivo</span>
+                  <h3>Travelgram</h3>
+                  <p>Perfil de rede social de viagens com galeria de fotos.</p>
+                  <span class="card-link">Ver projeto <i>→</i></span>
+                </div>
+              </a>
+            </article>
 
-            <div class="card">
-              <figure>
-                <a
-                  href="https://miguelgervasio.github.io/portal-de-noticias/"
-                  target="_blank"
-                >
+            <article class="card reveal">
+              <a
+                href="https://miguelgervasio.github.io/portal-de-noticias/"
+                target="_blank"
+                rel="noopener"
+              >
+                <div class="card-media">
                   <img
                     src="./assets/images/projects/project-02.png"
-                    alt="Imagem do projeto"
+                    alt="Tela do projeto Tech News"
                   />
-                </a>
-                <figcaption>
-                  <span>Tech News</span>
-                </figcaption>
-              </figure>
-            </div>
+                </div>
+                <div class="card-body">
+                  <span class="tag">Layout responsivo</span>
+                  <h3>Tech News</h3>
+                  <p>Portal de notícias de tecnologia com grid de destaques.</p>
+                  <span class="card-link">Ver projeto <i>→</i></span>
+                </div>
+              </a>
+            </article>
 
-            <div class="card">
-              <figure>
-                <a
-                  href="https://miguelgervasio.github.io/projeto-receita/"
-                  target="_blank"
-                >
+            <article class="card reveal">
+              <a
+                href="https://miguelgervasio.github.io/projeto-receita/"
+                target="_blank"
+                rel="noopener"
+              >
+                <div class="card-media">
                   <img
                     src="./assets/images/projects/project-03.png"
-                    alt="Imagem do projeto"
+                    alt="Tela do projeto Página de receita"
                   />
-                </a>
-                <figcaption>
-                  <span>Página de receita</span>
-                </figcaption>
-              </figure>
-            </div>
+                </div>
+                <div class="card-body">
+                  <span class="tag">Layout</span>
+                  <h3>Página de receita</h3>
+                  <p>Página de receita com tipografia e layout editorial.</p>
+                  <span class="card-link">Ver projeto <i>→</i></span>
+                </div>
+              </a>
+            </article>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="services">
-      <div class="container py-lg">
-        <header>
-          <h2>Meus serviços</h2>
-          <span>Como posso ajudar o seu negócio</span>
-        </header>
+      <section id="services">
+        <div class="container py-xl">
+          <header class="section-header reveal">
+            <span class="eyebrow">Serviços</span>
+            <h2>Meus serviços</h2>
+            <p>Como posso ajudar o seu negócio</p>
+          </header>
 
-        <div class="info-services">
-          <div class="service">
-            <img src="./assets/icons/computer.svg" alt="Logo computador" />
-
-            <div>
-              <span>Websites e Aplicativos</span>
+          <div class="info-services">
+            <div class="service reveal">
+              <div class="service-icon">
+                <img src="./assets/icons/computer.svg" alt="" />
+              </div>
+              <h3>Websites e Aplicativos</h3>
               <p>Desenvolvimento de interfaces</p>
             </div>
-          </div>
 
-          <div class="service">
-            <img src="./assets/icons/api.svg" alt="Logo banco de dados" />
-
-            <div>
-              <span>API e Banco de Dados</span>
+            <div class="service reveal">
+              <div class="service-icon">
+                <img src="./assets/icons/api.svg" alt="" />
+              </div>
+              <h3>API e Banco de Dados</h3>
               <p>Criação de serviços do sistema</p>
             </div>
-          </div>
 
-          <div class="service">
-            <img src="./assets/icons/devops.svg" alt="Logo devops" />
-
-            <div>
-              <span>DevOps</span>
+            <div class="service reveal">
+              <div class="service-icon">
+                <img src="./assets/icons/devops.svg" alt="" />
+              </div>
+              <h3>DevOps</h3>
               <p>Gestão e infraestrutura da aplicação</p>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="contact">
-      <div class="container py-lg">
-        <header>
-          <h2>Gostou do meu trabalho?</h2>
-          <span>Entre em contato comigo!</span>
-        </header>
+      <section id="contact">
+        <div class="container py-xl">
+          <header class="section-header reveal">
+            <span class="eyebrow">Contato</span>
+            <h2>Gostou do meu trabalho?</h2>
+            <p>Entre em contato comigo!</p>
+          </header>
 
-        <div class="contact-icons">
-          <div>
+          <div class="contact-links">
             <a
+              class="reveal"
               href="https://www.linkedin.com/in/miguel-gervasio/"
               target="_blank"
+              rel="noopener"
             >
-              <img
-                src="./assets/icons/linkedin.svg"
-                class="social"
-                alt="Ícone do linkedin"
-              />
-              Linkedin
-              <img src="./assets/icons/arrow.svg" alt="" />
+              <img src="./assets/icons/linkedin.svg" alt="" />
+              LinkedIn
+              <img class="arrow" src="./assets/icons/arrow.svg" alt="" />
             </a>
-          </div>
 
-          <div>
-            <a href="https://github.com/miguelgervasio" target="_blank">
-              <img
-                src="./assets/icons/github.svg"
-                class="social"
-                alt="Ícone do github"
-              />
-              Github
-              <img src="./assets/icons/arrow.svg" alt="" />
-            </a>
-          </div>
-
-          <div>
             <a
-              href="mailto:miiguelgervasio@gmail.com?subject=Contato%20via%20portfólio"
+              class="reveal"
+              href="https://github.com/miguelgervasio"
               target="_blank"
+              rel="noopener"
             >
-              <img
-                src="./assets/icons/email.svg"
-                class="social"
-                alt="Ícone do email"
-              />
-              Email
-              <img src="./assets/icons/arrow.svg" alt="" />
+              <img src="./assets/icons/github.svg" alt="" />
+              GitHub
+              <img class="arrow" src="./assets/icons/arrow.svg" alt="" />
+            </a>
+
+            <a
+              class="reveal"
+              href="mailto:miiguelgervasio@gmail.com?subject=Contato%20via%20portfólio"
+            >
+              <img src="./assets/icons/email.svg" alt="" />
+              E-mail
+              <img class="arrow" src="./assets/icons/arrow.svg" alt="" />
             </a>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
     <footer>
       <div class="container">
-        <span>© Copyright 2025. Todos os direitos reservados.</span>
+        <span
+          >© <span id="year"></span> Miguel Gervasio. Todos os direitos
+          reservados.</span
+        >
       </div>
     </footer>
   </body>

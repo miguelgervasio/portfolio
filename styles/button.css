@@ -1,12 +1,36 @@
 .button {
-  border: none;
-  background-color: var(--bg-button);
-
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
   width: fit-content;
 
-  border-radius: 0.5rem;
-  padding: 0.5rem 1rem;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: #fff;
+
+  border: none;
+  border-radius: 999px;
+  padding: 0.625rem 1.25rem;
+  background-color: var(--bg-button);
+  box-shadow:
+    0 0 0 1px rgb(255 255 255 / 0.08) inset,
+    0 8px 24px -8px rgb(37 99 235 / 0.7);
+
+  transition:
+    background-color 200ms,
+    transform 200ms var(--ease-out),
+    box-shadow 200ms;
+
+  &:hover {
+    color: #fff;
+    background-color: var(--bg-button-hover);
+    transform: translateY(-2px);
+    box-shadow:
+      0 0 0 1px rgb(255 255 255 / 0.12) inset,
+      0 12px 28px -8px rgb(59 130 246 / 0.8);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
 }

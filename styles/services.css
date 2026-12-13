@@ -1,39 +1,45 @@
 #services {
-  background: url(../assets/images/bg-help.png);
-  background-size: cover;
+  position: relative;
+  background:
+    linear-gradient(var(--bg-color), rgb(11 17 32 / 0.9) 25%, rgb(11 17 32 / 0.9) 75%, var(--bg-color)),
+    url(../assets/images/bg-help.png) center / cover;
 
-  & header {
-    margin-block: 2rem;
-
-    & h2,
-    & h2 + span {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    & h2 + span {
-      font-size: var(--fs-sm);
-      color: var(--text-color-secondary);
-    }
+  & .info-services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 1.5rem;
   }
 
   & .service {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
+    align-items: flex-start;
+    gap: 0.75rem;
 
-    gap: 1.5rem;
-    margin-block: 2.5rem;
+    padding: 2rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--stroke-color);
+    background: linear-gradient(180deg, rgb(22 33 58 / 0.8), rgb(17 26 46 / 0.6));
 
-    & span {
-      font-size: var(--fs-sm);
-      font-weight: var(--font-bold);
-      color: var(--text-color-primary);
+    transition:
+      var(--reveal),
+      transform 500ms var(--ease-out),
+      border-color 400ms ease;
 
-      display: block;
-      text-align: center;
+    &:hover {
+      transform: translateY(-6px);
+      border-color: rgb(96 165 250 / 0.4);
+
+      & .service-icon {
+        transform: rotate(-6deg) scale(1.08);
+        background: rgb(37 99 235 / 0.25);
+      }
+    }
+
+    & h3 {
+      margin-top: 0.75rem;
+      font-size: 1.125rem;
+      letter-spacing: -0.02em;
     }
 
     & p {
@@ -41,15 +47,24 @@
       color: var(--text-color-secondary);
     }
   }
-}
 
-@media (width >= 80em) {
-  #services {
-    & .info-services {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
+  & .service-icon {
+    display: grid;
+    place-items: center;
 
-      margin-top: 2rem;
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 0.875rem;
+    background: rgb(37 99 235 / 0.14);
+    border: 1px solid rgb(96 165 250 / 0.25);
+
+    transition:
+      transform 400ms var(--ease-out),
+      background-color 300ms;
+
+    & img {
+      width: 1.75rem;
+      height: 1.75rem;
     }
   }
 }
